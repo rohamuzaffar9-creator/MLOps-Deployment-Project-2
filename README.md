@@ -1,0 +1,2 @@
+# MLOps-Deployment-Project-2
+Goal Implement a CI/CD pipeline using Jenkins Multi-Branch Pipeline, Docker, and MLflow to automate ML model  training, testing, and deployment across dev, pre-prod, and prod environments with Iris Dataset and Random  Forest Classifie
